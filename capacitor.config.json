@@ -1,6 +1,0 @@
-{
-  "appId": "fr.ohn.metrohnome",
-  "appName": "MétrOHNome",
-  "webDir": "www",
-  "server": { "androidScheme": "https" }
-}
